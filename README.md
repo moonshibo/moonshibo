@@ -4,10 +4,10 @@
 
 <table>
   <tr>
-    <td width="36%" valign="middle" align="center">
+    <td width="38%" valign="middle" align="center">
       <img src="./assets/elsie.gif" width="100%" alt="Elsie — TeamLC Mascot" />
     </td>
-    <td width="64%" valign="top">
+    <td width="62%" valign="top">
       <h3>Hey, I'm Marc Laurence (<code>@moonshibo</code>) 👋</h3>
       <p>
         <strong>Aspiring Product Engineer · Full-Stack Developer · Creative Technologist</strong>
@@ -21,8 +21,9 @@
         <img src="https://img.shields.io/badge/Philippines-Open%20to%20Internships-161b22?style=flat-square&logoColor=7dd3fc" alt="Philippines" />
       </p>
       <p align="left">
-        <img src="https://github-readme-stats.vercel.app/api?username=moonshibo&show_icons=true&hide_title=true&bg_color=0d1117&border_color=21262d&title_color=7dd3fc&icon_color=7dd3fc&text_color=e6edf3&ring_color=7dd3fc" width="53%" alt="moonshibo GitHub Stats" />
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=moonshibo&layout=compact&hide_title=true&bg_color=0d1117&border_color=21262d&title_color=7dd3fc&text_color=e6edf3" width="45%" alt="moonshibo Top Languages" />
+        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=moonshibo&layout=compact&hide_title=true&bg_color=0d1117&border_color=21262d&title_color=7dd3fc&text_color=e6edf3" width="50%" valign="middle" alt="moonshibo Top Languages" />
+        &nbsp;
+        <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=ts,js,py,php,cpp,css,react,nextjs,tailwind,vite,laravel,supabase,postgres,sqlite,docker,git,github,vercel&theme=dark&perline=6" width="47%" valign="middle" alt="Technologies & Tools" /></a>
       </p>
     </td>
   </tr>
@@ -63,16 +64,6 @@
     </td>
   </tr>
 </table>
-
-<br />
-
-### 🛠️ Technologies & Tools
-
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,js,py,php,cpp,react,nextjs,tailwind,vite,laravel,supabase,postgres,sqlite,docker,git,github,vercel&theme=dark&perline=9" alt="Tech Stack Icons" />
-  </a>
-</p>
 
 <br />
 
