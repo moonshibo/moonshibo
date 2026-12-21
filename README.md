@@ -2,7 +2,7 @@
   <img src="./assets/banner-path.png" alt="Marc Laurence / moonshibo — Product Engineering · Systems & DevOps · AI & Automation" width="100%" />
 </p>
 
-<img align="left" src="./assets/elsie-reading-brown.gif" width="38%" alt="Elsie, the TeamLC mascot, reading the profile" />
+<img align="left" src="./assets/elsie-reading-brown-spaced.gif" width="38%" alt="Elsie, the TeamLC mascot, reading the profile" />
 
 ### Hey, I'm Marc Laurence (@moonshibo) 👋
 
@@ -16,6 +16,8 @@ I'm particularly interested in infrastructure, CI/CD, developer tooling, and AI-
 
 [Email me](mailto:marclaurencepabs@gmail.com) · [LinkedIn](https://www.linkedin.com/in/marc-pabalan-768807305/)
 
+<br clear="all" />
+
 ### 🛠️ Technologies & Tools
 
 <p>
@@ -23,8 +25,6 @@ I'm particularly interested in infrastructure, CI/CD, developer tooling, and AI-
   <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=ts,js,py,php,cpp,css&theme=dark&perline=6" width="240" alt="TypeScript, JavaScript, Python, PHP, C++, CSS" /></a>
   <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=nextjs,react,laravel,tailwind,vite,sqlite&theme=dark&perline=6" width="240" alt="Next.js, React, Laravel, Tailwind CSS, Vite, SQLite" /></a>
 </p>
-
-<br clear="all" />
 
 ## 🚀 What I'm Building
 
