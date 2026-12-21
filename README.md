@@ -1,12 +1,13 @@
 <p align="center">
-  <img src="./assets/banner.png" alt="Marc Laurence / moonshibo — Product Engineering · Software · Creative Technology" width="100%" />
+  <img src="./assets/banner.png" alt="Marc Laurence / moonshibo — Product Engineering - Software - Creative Technology" width="100%" />
 </p>
-
-<br />
 
 <table>
   <tr>
-    <td width="55%" valign="top">
+    <td width="36%" valign="middle" align="center">
+      <img src="./assets/elsie.gif" width="100%" alt="Elsie — TeamLC Mascot" />
+    </td>
+    <td width="64%" valign="top">
       <h3>Hey, I'm Marc Laurence (<code>@moonshibo</code>) 👋</h3>
       <p>
         <strong>Aspiring Product Engineer · Full-Stack Developer · Creative Technologist</strong>
@@ -15,22 +16,14 @@
         I build software that connects real-world problems with thoughtful engineering—from Filipino commuter navigation and civic technology to atmospheric games and developer tools.
       </p>
       <p>
-        I enjoy taking ideas beyond prototypes: thinking through architecture, UX, testing, deployment, and the details that make software genuinely useful.
-      </p>
-      <p>
-        <a href="mailto:marclaurencepabs@gmail.com">
-          <img src="https://img.shields.io/badge/Email-marclaurencepabs%40gmail.com-161b22?style=flat-square&logo=gmail&logoColor=7dd3fc" alt="Email" />
-        </a>
-        <a href="mailto:cumiiyt@gmail.com">
-          <img src="https://img.shields.io/badge/Alt-cumiiyt%40gmail.com-161b22?style=flat-square&logo=gmail&logoColor=7dd3fc" alt="Alt Email" />
-        </a>
+        <a href="mailto:marclaurencepabs@gmail.com"><img src="https://img.shields.io/badge/Email-marclaurencepabs%40gmail.com-161b22?style=flat-square&logo=gmail&logoColor=7dd3fc" alt="Email" /></a>
+        <a href="mailto:cumiiyt@gmail.com"><img src="https://img.shields.io/badge/Alt-cumiiyt%40gmail.com-161b22?style=flat-square&logo=gmail&logoColor=7dd3fc" alt="Alt Email" /></a>
         <img src="https://img.shields.io/badge/Philippines-Open%20to%20Internships-161b22?style=flat-square&logoColor=7dd3fc" alt="Philippines" />
       </p>
-    </td>
-    <td width="45%" valign="top" align="center">
-      <img src="https://github-readme-stats.vercel.app/api?username=moonshibo&show_icons=true&hide_border=false&bg_color=0d1117&border_color=21262d&title_color=7dd3fc&icon_color=7dd3fc&text_color=e6edf3&ring_color=7dd3fc" width="100%" alt="moonshibo GitHub Stats" />
-      <br />
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=moonshibo&layout=compact&hide_border=false&bg_color=0d1117&border_color=21262d&title_color=7dd3fc&text_color=e6edf3" width="100%" alt="moonshibo Top Languages" />
+      <p align="left">
+        <img src="https://github-readme-stats.vercel.app/api?username=moonshibo&show_icons=true&hide_title=true&bg_color=0d1117&border_color=21262d&title_color=7dd3fc&icon_color=7dd3fc&text_color=e6edf3&ring_color=7dd3fc" width="53%" alt="moonshibo GitHub Stats" />
+        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=moonshibo&layout=compact&hide_title=true&bg_color=0d1117&border_color=21262d&title_color=7dd3fc&text_color=e6edf3" width="45%" alt="moonshibo Top Languages" />
+      </p>
     </td>
   </tr>
 </table>
@@ -43,7 +36,7 @@
   <tr>
     <td width="50%" valign="top">
       <h4>🚍 <a href="https://github.com/moonshibo/Parapo">ParaPo</a> — Smarter Commuting for Filipinos</h4>
-      <p>Mobile-first commute navigation platform helping Filipino commuters discover public transit routes, landmarks, and step-by-step directions.</p>
+      <p>Mobile-first commute navigation platform helping Filipino commuters discover public transit routes, landmarks, and practical step-by-step directions.</p>
       <p>
         <a href="https://parapo-virid.vercel.app/">
           <img src="https://img.shields.io/badge/Live_Demo-parapo--virid.vercel.app-161b22?style=flat-square&logo=vercel&logoColor=7dd3fc" alt="ParaPo Live Demo" />
