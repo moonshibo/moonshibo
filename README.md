@@ -1,71 +1,64 @@
 <p align="center">
-  <img src="./assets/banner.png" alt="Marc Laurence / moonshibo — Product Engineering - Software - Creative Technology" width="100%" />
+  <img src="./assets/banner.png" alt="Marc Laurence / moonshibo — Product Engineering · Software · Creative Technology" width="100%" />
 </p>
 
-<table>
-  <tr>
-    <td width="38%" valign="middle" align="center">
-      <img src="./assets/elsie.gif" width="100%" alt="Elsie — TeamLC Mascot" />
-    </td>
-    <td width="62%" valign="top">
-      <h3>Hey, I'm Marc Laurence (<code>@moonshibo</code>) 👋</h3>
-      <p>
-        <strong>Aspiring Product Engineer · Full-Stack Developer · Creative Technologist</strong>
-      </p>
-      <p>
-        I build software that connects real-world problems with thoughtful engineering—from Filipino commuter navigation and civic technology to atmospheric games and developer tools.
-      </p>
-      <p>
-        <a href="mailto:marclaurencepabs@gmail.com"><img src="https://img.shields.io/badge/Email-marclaurencepabs%40gmail.com-161b22?style=flat-square&logo=gmail&logoColor=7dd3fc" alt="Email" /></a>
-        <a href="mailto:cumiiyt@gmail.com"><img src="https://img.shields.io/badge/Alt-cumiiyt%40gmail.com-161b22?style=flat-square&logo=gmail&logoColor=7dd3fc" alt="Alt Email" /></a>
-        <img src="https://img.shields.io/badge/Philippines-Open%20to%20Internships-161b22?style=flat-square&logoColor=7dd3fc" alt="Philippines" />
-      </p>
-      <p align="left">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=moonshibo&layout=compact&hide_title=true&bg_color=0d1117&border_color=21262d&title_color=7dd3fc&text_color=e6edf3" width="50%" valign="middle" alt="moonshibo Top Languages" />
-        &nbsp;
-        <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=ts,js,py,php,cpp,css,react,nextjs,tailwind,vite,laravel,supabase,postgres,sqlite,docker,git,github,vercel&theme=dark&perline=6" width="47%" valign="middle" alt="Technologies & Tools" /></a>
-      </p>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="./assets/elsie-reading.gif" width="184" alt="Elsie, the TeamLC mascot, reading the profile from top to bottom" />
+</p>
 
-<br />
+<h2 align="center">Hey, I'm Marc Laurence (@moonshibo) 👋</h2>
 
-### 🚀 What I'm Building
+<p align="center">
+  <strong>Aspiring Product Engineer · Full-Stack Developer · Creative Technologist</strong>
+</p>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🚍 <a href="https://github.com/moonshibo/Parapo">ParaPo</a> — Smarter Commuting for Filipinos</h4>
-      <p>Mobile-first commute navigation platform helping Filipino commuters discover public transit routes, landmarks, and practical step-by-step directions.</p>
-      <p>
-        <a href="https://parapo-virid.vercel.app/">
-          <img src="https://img.shields.io/badge/Live_Demo-parapo--virid.vercel.app-161b22?style=flat-square&logo=vercel&logoColor=7dd3fc" alt="ParaPo Live Demo" />
-        </a>
-      </p>
-      <sub><code>Next.js</code> · <code>TypeScript</code> · <code>Tailwind</code> · <code>Supabase</code> · <code>PostGIS</code> · <code>MapLibre</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🏛️ IntRENEt — Barangay Request Management</h4>
-      <p>Collaborative civic technology platform streamlining barangay service requests, RBAC verification, AI-assisted categorization, routing, and admin workflows.</p>
-      <sub><code>Laravel</code> · <code>PHP</code> · <code>Vite</code> · <code>Docker</code> · <code>SQL</code> · <code>CI/CD</code></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🎮 <a href="https://github.com/moonshibo/soullight">Soul Light: The Last Ember</a></h4>
-      <p>Atmospheric, nonviolent 2D puzzle-platformer exploring environmental storytelling, light-based resource mechanics, and game design.</p>
-      <sub><code>Python</code> · <code>pygame-ce</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🌙 Hanya — Psychological Horror Experience</h4>
-      <p>Atmospheric horror game with <strong>TeamLC</strong> combining character-driven storytelling, PSX-inspired stylized visuals, and local AI voice tooling.</p>
-      <sub><code>Game Dev</code> · <code>3D</code> · <code>Python</code> · <code>AI Voice</code> · <code>Web</code></sub>
-    </td>
-  </tr>
-</table>
+I build software that connects real-world problems with thoughtful engineering—from Filipino commuter navigation and civic technology to atmospheric games and developer tools.
 
-<br />
+📍 **Philippines · Open to internships**
+
+[Email me](mailto:marclaurencepabs@gmail.com) · [Alternative email](mailto:cumiiyt@gmail.com)
+
+## 🚀 What I'm Building
+
+### 🚍 [ParaPo](https://github.com/moonshibo/Parapo) — Smarter Commuting for Filipinos
+
+Mobile-first commute navigation platform helping Filipino commuters discover public transit routes, landmarks, and practical step-by-step directions.
+
+**Stack:** Next.js · TypeScript · Tailwind CSS · Supabase · PostGIS · MapLibre
+
+[Live demo ↗](https://parapo-virid.vercel.app/) · [Source code ↗](https://github.com/moonshibo/Parapo)
+
+### 🏛️ IntRENEt — Barangay Request Management
+
+Collaborative civic technology platform streamlining barangay service requests, RBAC verification, AI-assisted categorization, routing, and administrative workflows.
+
+**Stack:** Laravel · PHP · Vite · Docker · SQL · CI/CD
+
+### 🎮 [Soul Light: The Last Ember](https://github.com/moonshibo/soullight)
+
+Atmospheric, nonviolent 2D puzzle-platformer exploring environmental storytelling, light-based resource mechanics, and game design.
+
+**Stack:** Python · pygame-ce
+
+### 🌙 Hanya — Psychological Horror Experience
+
+Atmospheric horror game with **TeamLC** combining character-driven storytelling, PSX-inspired stylized visuals, and local AI voice tooling.
+
+**Stack:** Game development · 3D · Python · AI voice · Web
+
+## 🛠️ Technologies & Tools
+
+<p>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=ts,js,py,php,cpp,css&theme=dark&perline=6" width="240" alt="TypeScript, JavaScript, Python, PHP, C++, CSS" /></a>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite,laravel,supabase&theme=dark&perline=6" width="240" alt="React, Next.js, Tailwind CSS, Vite, Laravel, Supabase" /></a>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=postgres,sqlite,docker,git,github,vercel&theme=dark&perline=6" width="240" alt="PostgreSQL, SQLite, Docker, Git, GitHub, Vercel" /></a>
+</p>
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=moonshibo&layout=compact&hide_title=true&bg_color=0d1117&border_color=21262d&title_color=7dd3fc&text_color=e6edf3" width="320" alt="moonshibo's GitHub top languages" />
+</p>
+
+---
 
 <p align="center">
   <em>Good software should be useful. Great software should feel effortless.</em>
